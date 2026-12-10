@@ -15,6 +15,7 @@ interface DeliveryCase {
 
 const DELIVERY_CASES: DeliveryCase[] = [
   // 최신순
+  { id: 130, schoolName: "화잠초등학교",       deliveryDate: "2026-12-05", modelNames: "SLD-1757-B,SLC-1657", imageUrl: "/images/delivery/화잠초등학교_20261205.jpg" },
   { id: 129, schoolName: "성일여자고등학교", deliveryDate: "2026-11-28", modelNames: "SLD-17577-B,SLC-16597", imageUrl: "/images/delivery/성일여자고등학교_20261128.jpg" },
   { id: 128, schoolName: "서이초등학교",       deliveryDate: "2026-11-27", modelNames: "SLD-0773,SLC-0656",   imageUrl: "/images/delivery/서이초등학교_20261127.jpg" },
   { id: 127, schoolName: "한밭중학교",         deliveryDate: "2026-11-25", modelNames: "SLD-0714,SLC-0853",   imageUrl: "/images/delivery/한밭중학교_20261125.jpg" },
